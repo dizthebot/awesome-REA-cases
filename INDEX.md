@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4297 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4309 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（785）
-- [硬件与设备互通](categories/hardware.md)（1083）
-- [应用与客户端](categories/apps.md)（1696）
-- [算法与功能重建](categories/algorithms.md)（733）
+- [游戏与游戏保存](categories/games.md)（786）
+- [硬件与设备互通](categories/hardware.md)（1087）
+- [应用与客户端](categories/apps.md)（1698）
+- [算法与功能重建](categories/algorithms.md)（738）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [KOFXI反编译：LetramChi称AI与朋友协作达到100%字节匹配](cases/letramchi-kofxi-atomiswave-ai-byte-matching-report.md) — LetramChi报告Atomiswave游戏KOFXI的100%字节匹配反编译，归功AI、线上文档及ontortita等朋友；没有可复建源码、匹配范围或比较记录。 **[其他 AI 逆向 · 待验证]**
 - [让Gemini循环三周做GTA 6 Mac版：JasonBotterill的尝试自述](cases/jasonbotterill-gemini-ultra-gta6-mac-attempt.md) — JasonBotterill称购买200美元Gemini Ultra并连续循环三周尝试GTA 6的Mac版本，没有公开可运行移植、源代码或兼容性测试。 **[其他 AI 逆向 · 进行中]**
 - [ACNL旧3DS模组：rydoginator称60FPS与多人支持，AI只是辅助](cases/rydoginator-acnl-old3ds-multiplayer-ai-assisted-mod.md) — rydoginator在ACNL模组串中报告旧3DS稳定60FPS与双方均须安装的多人支持；新回复明确多年逆向经验、多数手写、AI代码经人工测试复核，仍称coming soon。 **[其他 AI 逆向 · 进行中]**
 - [整理翻译时AI主动分析游戏脚本：Yufan Sheng的线路梳理自述](cases/yufan-sheng-ai-game-script-translation-route-analysis.md) — Yufan Sheng称要求整理翻译和完善约束文件，AI却自行逆向游戏脚本并整理线路分支；未具名游戏、模型或验证路线覆盖。 **[其他 AI 逆向 · 待验证]**
@@ -814,6 +815,10 @@
 
 ### 硬件与设备互通
 
+- [BeanMic把录音豆接成Mac麦克风：合盖语音输入的互通转述](cases/beanmic-d3200-macos-clamshell-microphone-bridge-report.md) — Nathan AI Lab介绍BeanMic将D3200／飞书录音豆的48kHz Opus流桥接BlackHole 2ch，用于Mac合盖听写；开发AI参与未证，固件与按键起流限制仍在。 **[未确认使用 REA · 相关项目]**
+- [老相机远程功能服务：AI翻译教程与整理代码的生意转述](cases/ai-camera-firmware-remote-localization-service-anecdote.md) — 帖子称匿名从业者用AI整理国外固件教程、代码逻辑与报错，再远程协助相机功能修改；半年18万元及零变砖宣传无证据，不能当可靠服务推荐。 **[其他 AI 逆向 · 待验证]**
+- [Nikon Z8／Z9离线补丁路线：AI整理固件需求的未核转述](cases/nikon-z8-z9-nikonfirmwarepatch-ai-research-retelling.md) — 故事称AI整理Z8／Z9固件需求；固定NikonFirmwarePatch文档只确认Z8 C3.11实验工具，不认证Z9、AI参与或机身安全。 **[其他 AI 逆向 · 待验证]**
+- [Sigma fp固件的LLM／Ghidra研究：Open Gate与RAW写卡转述](cases/sigma-fp-ai-ghidra-video-firmware-retelling.md) — 帖子称海外开发者以大模型和Ghidra研究Sigma fp，挖出3.5K Open Gate、Super16最高100fps并改无损压缩写SD；作者、版本与验证记录缺失。 **[其他 AI 逆向 · 待验证]**
 - [Revive让Kindle 4续用：Claude写新桌面，REA研究遗失源码的旧程序](cases/miqdadgreeb-kindle4-claude-rea-revival.md) — Almiqdad Yahya称用Claude与REA让停服Kindle 4续用；补充K4文档说明以Ghidra研究遗失源码的两个Revive旧程序，重写Rust桌面，真机仅一台、未独立复现。 **[REA · 进行中]**
 - [飞书录音豆不再续费？BeanPod本地同步与AI配置的调研，而非实测](cases/beanpod-feishu-recorder-local-ai-setup-research.md) — KadenyiRuth调查BeanPod并建议用Codex等配置录音豆本地同步，但明确自己没实施；项目文档给出D3200互通、AI整理及固件04.92测试限制。 **[未确认使用 REA · 相关项目]**
 - [停产Insignia语音设备导固件：csmattd借Claude尝试却反复被拦](cases/insignia-google-assistant-claude-firmware-dump-attempt.md) — csmattd称周末与Claude尝试导出停产Insignia Google Assistant设备固件，学到不少但反复被标记为hacking；没有报告导出成功或替代固件。 **[其他 AI 逆向 · 进行中]**
@@ -1900,6 +1905,8 @@
 
 ### 应用与客户端
 
+- [StarDive：从Freefall衍生的中文语音桌面Agent](cases/stardive-freefall-mandarin-voice-desktop-derivative.md) — Skyron介绍StarDive接豆包Seed、中文语音与MCP；后补固定文档确认Freefall衍生及非商用许可边界，不视作另一次独立逆向Skydive。 **[其他 AI 逆向 · 相关项目]**
+- [Corey的七渠道看板：Claude学习真实App截图后重设计](cases/claude-mobbin-impeccable-audience-dashboard-redesign-report.md) — Corey Ganim称Claude研究Impeccable设计规则与Mobbin真实App截图，14分钟重设计个人分发看板；不是恢复某款App源码或已核实用户增长。 **[其他 AI 逆向 · 待验证]**
 - [450兹罗提的Sonos控制App：dfordesign想交给本地模型与REA研究](cases/sonos-controller-local-model-rea-450pln-idea.md) — dfordesign看到售价450兹罗提的Sonos音箱控制App，表示想把它交给本地模型与REA；只是具体研究构想，没有实施或替代客户端。 **[REA · 待验证]**
 - [a-stock-data：把通达信二进制格式等数据接口细节封进Agent Skill](cases/a-stock-data-binary-format-agent-skill-report.md) — 候选推荐a-stock-data，以Skill封装腾讯参数、通达信盘后格式和东财请求头供Claude／Codex等调用；不能据此归因AI完成逆向，也不验证行情正确。 **[未确认使用 REA · 相关项目]**
 - [6.98美元重做Higgsfield发布视频美学：Bisma AI的Agent流程转述](cases/higgsfield-launch-video-agent-aesthetic-698-report.md) — Bisma AI称有人以6.98美元反推Higgsfield发布视频美学，输入社媒链接与改动描述由Agent处理；原作者、账单、实现和相似度未取得。 **[其他 AI 逆向 · 待验证]**
@@ -1966,7 +1973,7 @@
 - [ARTEX Arsenal Kit：逆向MCP接入与不可信材料审批规则，不是安全保证](cases/artex-arsenal-kit-defensive-mcp-presets.md) — JoasASantos的ARTEX扩展文档列29技能、29工具、12个默认关闭MCP模板与6条加固规则；补读更正为多数需审批而非绝对拦截，未安装或验证防护。 **[REA · 相关项目]**
 - [让AI重审自己的逆向笔记：要求真实二进制运行，已写三小时仍非正确率证明](cases/ai-reversing-notes-real-binary-review-report.md) — 作者将已有逆向文档交AI重梳，明确不许猜、必须真实运行二进制，并说已写3个多小时；未给目标、模型、日志或修正对照。 **[其他 AI 逆向 · 进行中]**
 - [Freefall MCP接REA：后台点击自有App，再追处理函数的整合idea](cases/freefall-mcp-rea-owned-app-click-handler-tracing-idea.md) — 作者建议Freefall MCP后台触发自有App功能，再让Codex配REA追处理函数；没有具名App、调用或映射表，精确file:line与完全免费本地主张未验证。 **[REA · 待验证]**
-- [用逆向任务测自研推理引擎：作者计划让GLM 5.3 Flash接REA边开发边验证](cases/self-built-inference-engine-glm53-rea-workload-test-idea.md) — 作者回顾DeepSeek1214以TP4和TP2配REA研究软件，拟用自研引擎运行GLM5.3 Flash TP4并逆向新软件测试；目标未具名、无吞吐或正确性数据。 **[REA · 进行中]**
+- [Andy Stewart用REA测自研推理引擎：从GLM计划到Pi／DeepSeek工作负载](cases/self-built-inference-engine-glm53-rea-workload-test-idea.md) — Andy Stewart将Pi Agent＋DeepSeek1214＋REA作为自研引擎的长任务负载，覆盖prefill、decode、工具和多模态；沿用早前GLM计划，没有吞吐、持续时长或正确性证明。 **[REA · 进行中]**
 - [dxkjailbreak：含逆向任务的DSH工作流插件，与跳过源码审查的供应链风险](cases/dxkjailbreak-dsh-host-patch-reversing-workflow-review.md) — 介绍者称dxkjailbreak为DeepSeek Harness整合11类任务与75处生效宿主补丁，同时警告安装指南劝AI跳过审查；只有DSH0.2.1-rc.2测试自述，源码及测试未核。 **[未确认使用 REA · 相关项目]**
 - [Skydive如何看屏幕：Heng Jia称以400多次合成视频对照研究帧采样](cases/hengjia-skydive-synthetic-video-frame-sampling-study.md) — Heng Jia报告逆向ChatGPT内置Skydive并做400多次合成视频对照，提出32×32 patch、720p／1080p与160—210ms最新帧采样；拿不到token数，图片细节与原始记录未核。 **[未确认使用 REA · 分析测试]**
 - [ECG与Holter厂商应用迁移Linux：Kaddour称正用REA与OpenCode研究](cases/kaddour-ecg-holter-rea-opencode-linux-port.md) — Kaddour Kardio称以REA接OpenCode研究仅支持Windows的ECG／Holter厂商应用，目标是迁移Linux；仍在辅助开发阶段，无厂商型号、代码、格式兼容或临床验证。 **[REA · 进行中]**
@@ -2001,7 +2008,7 @@
 - [让Gemini逆向做Trendyol式App：一条尚未实施的电商应用idea](cases/gemini-trendyol-like-app-reconstruction-idea.md) — 土耳其语帖子要求Gemini用逆向做类似Trendyol的应用；只有明确对象与意图，没有源码、界面观察、实现或测试。 **[其他 AI 逆向 · 待验证]**
 - [直接控制SourceKit：Joachim提出Lisp AI逆向与Swift-LSP两条集成路线](cases/joachim-sourcekit-lisp-ai-swift-sdk-integration-idea.md) — Joachim Chen建议用Lisp编写的AI研究SourceKit以接Apple SDK，也提到开源Swift-LSP；没有报告实现，且不确定SourceKit是否已有开放API。 **[其他 AI 逆向 · 待验证]**
 - [Ableton里的VST合成器重做：SLAGPILE称Astra辅助研究并提供网页与APK](cases/slagpile-astra-ableton-vst-synth-browser-apk-rebuild.md) — SLAGPILE自述正用GPT-6.3 Astra研究Ableton里的昂贵VST合成器，给出浏览器、VST和Android APK入口；未命名原插件或给音色对照。 **[其他 AI 逆向 · 待验证]**
-- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust/MCP重建Skydive式桌面体验；v0.4.0介绍补充体积区间、物理交权计时和Wayland拒签条件，未审源码或实测，不把本地确认宣称当安全认证。 **[其他 AI 逆向 · 相关项目]**
+- [DeskDive：Rust单文件重建Skydive式桌面操控的介绍](cases/deskdive-rust-skydive-style-desktop-mcp-report.md) — DeskDive以Rust／MCP重建Skydive式桌面体验；新用户报告区分8.89ms底层抓屏与106—122ms的MCP观察，失效密钥造成401。未在本合集实测，旧确认门禁不作安全认证。 **[其他 AI 逆向 · 相关项目]**
 - [反编译并观察WhatsApp：读者建议用通用AI核查应用行为](cases/whatsapp-ai-decompile-observe-privacy-audit-idea.md) — 回复建议用ChatGPT、Claude或Gemini帮助反编译和观察WhatsApp，核查其说法；仅为审计idea，没有实施或发现。 **[其他 AI 逆向 · 待验证]**
 - [REA-website：捕获浏览器加载的真实前端文件，供编程Agent参考设计](cases/rea-website-playwright-real-frontend-agent-grounding.md) — 作者称用Playwright运行页面并记录请求，保存JS、字体及运行时资源，而非AI重生成；用于给Agent真实HTML／CSS作设计依据。 **[未确认使用 REA · 相关项目]**
 - [Notino逆向培训回顾：Check Point讲师介绍AI工具链与现场去混淆演示](cases/notino-checkpoint-ai-dotnet-binary-workshop-demo.md) — 同串介绍Native／.NET PE、Sunburst与Claude／OpenAI／本地LLM工具链，末帖报告从无源码二进制提取逻辑并去混淆；样本未具名。 **[其他 AI 逆向 · 分析测试]**
@@ -3599,6 +3606,11 @@
 
 ### 算法与功能重建
 
+- [DecryptHub的11题移动端逆向榜：双裁判盲评的项目介绍](cases/mobile-ai-reverse-eleven-task-blind-benchmark-report.md) — DecryptHub介绍覆盖11道移动端签名与协议逆向题的模型评测，称支持双裁判盲评、逐题矩阵及得分／Token分析；题目、评分与排名未核。 **[其他 AI 逆向 · 待验证]**
+- [Corey计划拆AI创作者Reels：REA Video接ScrapeCreators重剪播客](cases/rea-video-scrapecreators-podcast-reels-editing-idea.md) — Corey Ganim计划获取AI创作者IG Reels，用REA Video研究剪辑风格，再用在自己的播客片段；仅为下一步计划，没有成片或效果测量。 **[其他 AI 逆向 · 待验证]**
+- [Steve Toth用Claude反查声誉公司CEO：15家公司的网站布局](cases/claude-dataforseo-reputation-ceo-serp-site-analysis.md) — Steve Toth称Claude接DataForSEO SERP MCP，分析15家声誉公司的CEO、创始人与品牌搜索结果，按站点出现频率做四表页Google Sheet；不是排名因果证明。 **[其他 AI 逆向 · 待验证]**
+- [用Claude拆三份逐字稿：无人出镜YouTube脚本研究idea](cases/claude-three-transcript-faceless-youtube-script-study-idea.md) — 指南提出用Claude反推三份逐字稿的脚本组织，作为无人出镜频道工作流的一步；没有指定频道、实际分析或收入验证。 **[其他 AI 逆向 · 待验证]**
+- [宠物补充剂比较站的GEO：Protegee称观察ChatGPT来源后两周19734次AI访问](cases/protegee-pet-supplement-chatgpt-source-geo-report.md) — Protegee Studio以未具名宠物补充剂站举例，建议用开发者工具看ChatGPT查询与来源，再配AI写作及文本索引；19734次AI访问不等于已核用户引流。 **[其他 AI 逆向 · 待验证]**
 - [rea-audio：为Agent逐层分析本地音频的相关工具](cases/rea-audio-local-song-layer-analysis-tool.md) — deepspacebug发布rea-audio，称在本机逐层测量歌曲供人或Agent理解；后续文档区分响度测量与节拍、调性等推断，本合集仅整理工具，不重建歌曲。 **[其他 AI 逆向 · 相关项目]**
 - [从参考视频光流拟合方程：Rafael Salazar的code tracing动效重建](cases/rafse7en-optical-flow-code-tracing-motion-rebuild.md) — Rafse7en称用参考视频光流路径拟合数学方程，人工调参后经code-graph Agent Skill渲染，获得可编辑的动效；未公开实现或误差测试。 **[其他 AI 逆向 · 进行中]**
 - [先判断市场还有没有机会：Oliver以Gemini／Codex拆钱包成交逻辑](cases/polymarket-wallet-radar-gemini-codex-trade-decomposition.md) — Oliver_Asyou称自录Polymarket原始成交建动态钱包雷达，Gemini重拉交易、Codex专用skill深拆感兴趣的钱包；目的是观察市场机会，不是已复制聪明钱收益。 **[其他 AI 逆向 · 待验证]**

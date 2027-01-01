@@ -2,6 +2,10 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [BeanMic把录音豆接成Mac麦克风：合盖语音输入的互通转述](../cases/beanmic-d3200-macos-clamshell-microphone-bridge-report.md) — Nathan AI Lab介绍BeanMic将D3200／飞书录音豆的48kHz Opus流桥接BlackHole 2ch，用于Mac合盖听写；开发AI参与未证，固件与按键起流限制仍在。 **[未确认使用 REA · 相关项目]**
+- [老相机远程功能服务：AI翻译教程与整理代码的生意转述](../cases/ai-camera-firmware-remote-localization-service-anecdote.md) — 帖子称匿名从业者用AI整理国外固件教程、代码逻辑与报错，再远程协助相机功能修改；半年18万元及零变砖宣传无证据，不能当可靠服务推荐。 **[其他 AI 逆向 · 待验证]**
+- [Nikon Z8／Z9离线补丁路线：AI整理固件需求的未核转述](../cases/nikon-z8-z9-nikonfirmwarepatch-ai-research-retelling.md) — 故事称AI整理Z8／Z9固件需求；固定NikonFirmwarePatch文档只确认Z8 C3.11实验工具，不认证Z9、AI参与或机身安全。 **[其他 AI 逆向 · 待验证]**
+- [Sigma fp固件的LLM／Ghidra研究：Open Gate与RAW写卡转述](../cases/sigma-fp-ai-ghidra-video-firmware-retelling.md) — 帖子称海外开发者以大模型和Ghidra研究Sigma fp，挖出3.5K Open Gate、Super16最高100fps并改无损压缩写SD；作者、版本与验证记录缺失。 **[其他 AI 逆向 · 待验证]**
 - [Revive让Kindle 4续用：Claude写新桌面，REA研究遗失源码的旧程序](../cases/miqdadgreeb-kindle4-claude-rea-revival.md) — Almiqdad Yahya称用Claude与REA让停服Kindle 4续用；补充K4文档说明以Ghidra研究遗失源码的两个Revive旧程序，重写Rust桌面，真机仅一台、未独立复现。 **[REA · 进行中]**
 - [飞书录音豆不再续费？BeanPod本地同步与AI配置的调研，而非实测](../cases/beanpod-feishu-recorder-local-ai-setup-research.md) — KadenyiRuth调查BeanPod并建议用Codex等配置录音豆本地同步，但明确自己没实施；项目文档给出D3200互通、AI整理及固件04.92测试限制。 **[未确认使用 REA · 相关项目]**
 - [停产Insignia语音设备导固件：csmattd借Claude尝试却反复被拦](../cases/insignia-google-assistant-claude-firmware-dump-attempt.md) — csmattd称周末与Claude尝试导出停产Insignia Google Assistant设备固件，学到不少但反复被标记为hacking；没有报告导出成功或替代固件。 **[其他 AI 逆向 · 进行中]**

@@ -1,7 +1,7 @@
 # DeskDive: a reported single-binary Rust rebuild of Skydive-style desktop control
 
 Category: Applications and clients · Other AI-assisted work
-Record date: 2026-12-19
+Record date: 2026-12-22
 Stage: Related project
 
 At 10:49:47 Beijing time on December 17, 2026, CARV1N (@BonoDJblack) introduces DeskDive as an open-source Rust alternative to the Skydive desktop-control experience. It claims a 16.3 MB binary without Electron, support for DeepSeek, Gemini Live or local Ollama, and an MCP interface through which Claude Code/Codex can observe a real browser and operate the desktop. Retained as a related project rebuilding an existing desktop-agent experience, not a claim of Skydive decompilation or private-protocol compatibility.
@@ -14,9 +14,12 @@ A new introduction at 14:44:13 Beijing time on December 19 names lymvista/DeskDi
 
 The introduction quotes 5.74 ms for Linux X11 1080p captures and 5.57–10.63 ms median physical-takeover release on Apple M4. It claims real input pauses automation, the overlay stays out of screenshots, and high-risk actions require local Confirm that MCP cannot click. Windows remains unsigned, with SHA256SUMS checking recommended by the post; macOS needs quarantine handling and screen-recording/accessibility permissions. If a Wayland compositor cannot establish physical-input provenance, the confirmation gate reportedly returns Unavailable and refuses authorization. These are secondary feature, timing and safety claims, not an audit here; a local gate does not establish prompt-injection resistance or end-to-end latency. New wording does not erase earlier cloud-mode audio/screenshot transmission limits. No download, installation, desktop authorization or execution was performed.
 
+At 20:24:40 Beijing time on December 22, puddingdaddy (@Pudding20210820) adds a usage report: 8.89 ms low-level capture versus 106–122 ms desktop observation through MCP, emphasizing that fast capture does not mean fast delivery to the assistant. They say a stale DeepSeek key left in the terminal caused a 401 during zero-configuration diagnostics, easily mistaken for installation failure, and advertise a key-free checklist. Retrieval confirms only attribution and text; the linked checklist, hardware, resolution, revision, repetitions and raw logs were not obtained. The figures cannot be directly compared with the earlier 5.74 ms, extrapolated into end-to-end model latency or generalized into an installation defect. They remain user-reported; no check was run, key accessed or desktop authorized here.
+
 Sealed December 17 snapshot: 0 likes, 39 views, 0 reposts, 0 replies. The 1,264 repository stars are quoted by the post, not rechecked here.
 Sealed 17:32 candidate: 0 likes, 89 views, 0 reposts, 4 replies. Its 1,447 stars and precise millisecond figures are retellings, not replacements for the earlier snapshot or real-task performance evidence.
 December 18 at 08:30 retelling of v0.3.0: about 17 MB, Windows x64, both Mac chip families, Linux x86_64/ARM64 and Rust 1.89+. It claims 5.74 ms 1080p capture, 10.74 ms clicks/emergency stop, a 49 ms control loop and under 25 ms per step for Dexter-1-0.8B pointing on an RTX 4090. It says destructive actions freeze in Reviewing until local Confirm, with neither MCP nor synthetic input able to bypass it; double Escape or HUD Stop releases keys, and physical input pauses automation. No source review or execution establishes bypass resistance or end-to-end latency. It says local Ollama plus Whisper sends nothing and cloud mode sends screenshots without the overlay plus text, without explaining the difference from earlier continuous Gemini Live audio transmission. The new wording does not establish a narrower privacy boundary. Three days to 2,168 stars is a retelling; the candidate has 0 likes, 40 views, 0 reposts and 2 replies.
+At 20:24:40 Beijing time on December 22, 2026, puddingdaddy (@Pudding20210820) reports 8.89 ms low-level capture versus 106–122 ms desktop observation through MCP, and says a stale DeepSeek key left in the terminal caused a 401 during zero-configuration diagnostics. Original retrieval confirms attribution. Hardware, resolution, revision, repetitions and raw logs are absent, preventing direct comparison with the earlier 5.74 ms or inference of end-to-end model latency. The local 401 is not generalized into an installation defect. A key-free checklist is advertised but its linked content was not obtained. No check was run, key accessed or desktop authorized here. New candidate snapshot: 2 likes, 314 views, 0 reposts, 1 reply.
 
 ## Sources
 
@@ -24,5 +27,6 @@ December 18 at 08:30 retelling of v0.3.0: about 17 MB, Windows x64, both Mac chi
 - [Retelling of DeskDive v0.2.0 platform, pausing and cloud-data limits, December 17, 2026 at 17:32:11 Beijing time](https://x.com/i/status/2133495463156539403)
 - [Retelling of v0.3.0, local confirmation and the Dexter pointer model, December 18, 2026 at 08:30:00 Beijing time](https://x.com/i/status/2133721406382940224)
 - [Introduction to v0.4.0 sizes, physical takeover and Wayland confirmation limits, December 19, 2026 at 14:44:13 Beijing time](https://x.com/i/status/2134177970277527731)
+- [puddingdaddy separates capture from MCP observation and explains a local 401, December 22, 2026 at 20:24:40 Beijing time](https://x.com/i/status/2135350808980103581)
 
 [中文](../deskdive-rust-skydive-style-desktop-mcp-report.md) | [Back to editor picks](../../README.md) | [Full index](../../INDEX.en.md) | [Category](../../categories/en/apps.md)

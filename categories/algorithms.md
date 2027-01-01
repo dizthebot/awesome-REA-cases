@@ -2,6 +2,11 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [DecryptHub的11题移动端逆向榜：双裁判盲评的项目介绍](../cases/mobile-ai-reverse-eleven-task-blind-benchmark-report.md) — DecryptHub介绍覆盖11道移动端签名与协议逆向题的模型评测，称支持双裁判盲评、逐题矩阵及得分／Token分析；题目、评分与排名未核。 **[其他 AI 逆向 · 待验证]**
+- [Corey计划拆AI创作者Reels：REA Video接ScrapeCreators重剪播客](../cases/rea-video-scrapecreators-podcast-reels-editing-idea.md) — Corey Ganim计划获取AI创作者IG Reels，用REA Video研究剪辑风格，再用在自己的播客片段；仅为下一步计划，没有成片或效果测量。 **[其他 AI 逆向 · 待验证]**
+- [Steve Toth用Claude反查声誉公司CEO：15家公司的网站布局](../cases/claude-dataforseo-reputation-ceo-serp-site-analysis.md) — Steve Toth称Claude接DataForSEO SERP MCP，分析15家声誉公司的CEO、创始人与品牌搜索结果，按站点出现频率做四表页Google Sheet；不是排名因果证明。 **[其他 AI 逆向 · 待验证]**
+- [用Claude拆三份逐字稿：无人出镜YouTube脚本研究idea](../cases/claude-three-transcript-faceless-youtube-script-study-idea.md) — 指南提出用Claude反推三份逐字稿的脚本组织，作为无人出镜频道工作流的一步；没有指定频道、实际分析或收入验证。 **[其他 AI 逆向 · 待验证]**
+- [宠物补充剂比较站的GEO：Protegee称观察ChatGPT来源后两周19734次AI访问](../cases/protegee-pet-supplement-chatgpt-source-geo-report.md) — Protegee Studio以未具名宠物补充剂站举例，建议用开发者工具看ChatGPT查询与来源，再配AI写作及文本索引；19734次AI访问不等于已核用户引流。 **[其他 AI 逆向 · 待验证]**
 - [rea-audio：为Agent逐层分析本地音频的相关工具](../cases/rea-audio-local-song-layer-analysis-tool.md) — deepspacebug发布rea-audio，称在本机逐层测量歌曲供人或Agent理解；后续文档区分响度测量与节拍、调性等推断，本合集仅整理工具，不重建歌曲。 **[其他 AI 逆向 · 相关项目]**
 - [从参考视频光流拟合方程：Rafael Salazar的code tracing动效重建](../cases/rafse7en-optical-flow-code-tracing-motion-rebuild.md) — Rafse7en称用参考视频光流路径拟合数学方程，人工调参后经code-graph Agent Skill渲染，获得可编辑的动效；未公开实现或误差测试。 **[其他 AI 逆向 · 进行中]**
 - [先判断市场还有没有机会：Oliver以Gemini／Codex拆钱包成交逻辑](../cases/polymarket-wallet-radar-gemini-codex-trade-decomposition.md) — Oliver_Asyou称自录Polymarket原始成交建动态钱包雷达，Gemini重拉交易、Codex专用skill深拆感兴趣的钱包；目的是观察市场机会，不是已复制聪明钱收益。 **[其他 AI 逆向 · 待验证]**

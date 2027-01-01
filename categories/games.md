@@ -2,6 +2,7 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/games.md)
 
+- [KOFXI反编译：LetramChi称AI与朋友协作达到100%字节匹配](../cases/letramchi-kofxi-atomiswave-ai-byte-matching-report.md) — LetramChi报告Atomiswave游戏KOFXI的100%字节匹配反编译，归功AI、线上文档及ontortita等朋友；没有可复建源码、匹配范围或比较记录。 **[其他 AI 逆向 · 待验证]**
 - [让Gemini循环三周做GTA 6 Mac版：JasonBotterill的尝试自述](../cases/jasonbotterill-gemini-ultra-gta6-mac-attempt.md) — JasonBotterill称购买200美元Gemini Ultra并连续循环三周尝试GTA 6的Mac版本，没有公开可运行移植、源代码或兼容性测试。 **[其他 AI 逆向 · 进行中]**
 - [ACNL旧3DS模组：rydoginator称60FPS与多人支持，AI只是辅助](../cases/rydoginator-acnl-old3ds-multiplayer-ai-assisted-mod.md) — rydoginator在ACNL模组串中报告旧3DS稳定60FPS与双方均须安装的多人支持；新回复明确多年逆向经验、多数手写、AI代码经人工测试复核，仍称coming soon。 **[其他 AI 逆向 · 进行中]**
 - [整理翻译时AI主动分析游戏脚本：Yufan Sheng的线路梳理自述](../cases/yufan-sheng-ai-game-script-translation-route-analysis.md) — Yufan Sheng称要求整理翻译和完善约束文件，AI却自行逆向游戏脚本并整理线路分支；未具名游戏、模型或验证路线覆盖。 **[其他 AI 逆向 · 待验证]**
