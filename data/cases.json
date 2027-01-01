@@ -1,5 +1,154 @@
 [
   {
+    "id": "sonos-controller-local-model-rea-450pln-idea",
+    "title": "450兹罗提的Sonos控制App：dfordesign想交给本地模型与REA研究",
+    "category": "apps", "rea": "REA", "status": "unverified",
+    "summary": "dfordesign看到售价450兹罗提的Sonos音箱控制App，表示想把它交给本地模型与REA；只是具体研究构想，没有实施或替代客户端。",
+    "description": "2026年12月22日16:15:51（北京时间），@dfordesign以波兰语说，自己支持AI，但看到一个售价450兹罗提的Sonos音箱控制App，很想把它放进本地模型和REA研究。目标是这款控制应用，不是Sonos硬件固件；帖子没有给出应用名称或商店地址，配图短链不能补成已识别的软件版本。\n\n可保留的是由控制软件价格引发的具体逆向idea。作者没有说已抓包、分析协议、提取功能或完成替代品，也未指定本地模型、工时、平台和合法可用的接口。本合集补取原帖确认账号，未分析应用、访问音箱或验证重建可行性；保持unverified。",
+    "sources": [{"label": "dfordesign的Sonos控制App与本地模型／REA构想，2026-12-22", "url": "https://x.com/i/status/2135288193171722437"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照：0赞、140浏览、0转发、1回复；450兹罗提是作者描述的App价格，不是研究成本。"],
+    "en": {
+      "title": "A 450-zloty Sonos controller: dfordesign wants to investigate it with a local model and REA",
+      "summary": "Seeing a Sonos speaker-control app priced at 450 zlotys, dfordesign wants to put it through a local model and REA. This is an investigation idea, not an implementation or replacement client.",
+      "description": "At 16:15:51 Beijing time on December 22, 2026, @dfordesign writes in Polish that, despite supporting AI, seeing a Sonos speaker-control app priced at 450 zlotys makes them want to investigate it with a local model and REA. The target is the control application, not Sonos hardware firmware. The post provides neither an app name nor a store URL; a photo short link does not identify a software version.\n\nThe retained item is a concrete reverse-engineering idea prompted by controller pricing. The author does not report capturing traffic, analyzing a protocol, extracting features or building a replacement, and specifies no local model, effort, platform or legally usable interface. Retrieval confirmed the account. No app was analyzed, speaker accessed or reconstruction feasibility verified here; status remains unverified.",
+      "metadata": ["Candidate snapshot: 0 likes, 140 views, 0 reposts, 1 reply. The 450 zlotys is the author's stated app price, not research cost."],
+      "source_labels": ["dfordesign's Sonos controller and local-model/REA idea, December 22, 2026"]
+    }
+  },
+  {
+    "id": "rea-audio-local-song-layer-analysis-tool",
+    "title": "rea-audio：为Agent逐层分析本地音频的相关工具",
+    "category": "algorithms", "rea": "other-ai", "status": "related-project",
+    "summary": "deepspacebug发布rea-audio，称在本机逐层测量歌曲供人或Agent理解；后续文档区分响度测量与节拍、调性等推断，本合集仅整理工具，不重建歌曲。",
+    "description": "2026年12月22日17:05:14（北京时间），@deepspacebug介绍rea-audio：在用户本机逐层测量歌曲，再让人或AI Agent利用分析结果。短链展开到bugthesystem/rea-audio及其项目网站，具体对象是音频结构分析工具，不是某首歌曲的独立复现案例，也不因名称相似就认定使用morluto/rea。\n\n补读2026年12月27日05:58:45北京时间提交dabd8f60的README，这份窗口后的材料用于说明工具边界，不冒充发布当时功能。文档称以AUDIO.md包供Agent逐层阅读，涵盖响度、频谱、节拍、调性、和弦和段落；其中响度与峰值等列为测量，节奏、调性及结构列为推断，分轨和听审另有适配器或人工／Agent环节。不能把这类估计写成可靠恢复原始工程。\n\n项目同时宣传基于分析结果制作音乐的流程；本条仅作不复现音乐的工具介绍，不提取或提供任何受保护歌曲的音符、旋律、录音或重建材料，也不核验项目展示的听感分数。未下载音频、安装依赖、运行分析器或调用音乐生成服务；工具效果和隐私行为仍为项目自述，状态保留related-project。",
+    "sources": [
+      {"label": "deepspacebug发布rea-audio，2026-12-22", "url": "https://x.com/i/status/2135300621230309796"},
+      {"label": "窗口后补充：固定README说明测量、推断与Agent阅读，2026-12-27北京时间", "url": "https://github.com/bugthesystem/rea-audio/blob/dabd8f60b81333045820ca2efcfa59c309ae56f7/README.md"}
+    ],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照：5赞、299浏览、0转发、0回复；未播放或生成项目音乐，不将文档分数视为独立验证。"],
+    "en": {
+      "title": "rea-audio: a related tool for layer-by-layer local audio analysis by agents",
+      "summary": "deepspacebug introduces rea-audio for measuring songs locally for people or agents. Later docs distinguish loudness measurements from beat/key inferences. This entry describes the tool without reconstructing music.",
+      "description": "At 17:05:14 Beijing time on December 22, 2026, @deepspacebug introduces rea-audio: measure a song layer by layer on the user's machine, then let a person or AI agent use the analysis. Short links resolve to bugthesystem/rea-audio and its website. The concrete subject is an audio-structure analysis tool, not independent reproduction of a particular song; the similar name does not establish use of morluto/rea.\n\nSupplementary reading uses the README pinned to commit dabd8f60, dated December 27, 2026 at 05:58:45 Beijing time. This post-window material explains tool boundaries, not features proven available at announcement. The docs describe an AUDIO.md package for layered agent reading, covering loudness, spectrum, beats, key, chords and sections. Loudness and peaks are labeled measurements; rhythm, key and structure are inferences, with separate adapters or human/agent review for stems and listening. Such estimates do not establish reliable recovery of an original production project.\n\nThe project also advertises music-making workflows based on analysis. This entry is only a non-reproducing tool description: it extracts or supplies no protected song's notes, melody, recording or reconstruction material, and does not validate the project's listening scores. No audio was downloaded, dependencies installed, analyzer run or music-generation service called. Effectiveness and privacy behavior remain project claims; status is related project.",
+      "metadata": ["Candidate snapshot: 5 likes, 299 views, 0 reposts, 0 replies. Project music was neither played nor generated, and documented scores are not independent verification."],
+      "source_labels": ["deepspacebug announces rea-audio, December 22, 2026", "Post-window supplement: pinned README on measurements, inferences and agent reading, December 27, 2026 Beijing time"]
+    }
+  },
+  {
+    "id": "a-stock-data-binary-format-agent-skill-report",
+    "title": "a-stock-data：把通达信二进制格式等数据接口细节封进Agent Skill",
+    "category": "apps", "rea": "unknown", "status": "related-project",
+    "summary": "候选推荐a-stock-data，以Skill封装腾讯参数、通达信盘后格式和东财请求头供Claude／Codex等调用；不能据此归因AI完成逆向，也不验证行情正确。",
+    "description": "2026年12月22日17:33:00（北京时间）的候选推荐simonlin1212/a-stock-data，背景是A股行情、研报和资金数据分散、参数和格式各异。帖子称一个自包含Skill汇总34个数据源、87个端点、15层结构，处理腾讯K线分段参数、通达信二进制格式和东财Referer请求头，并可由Claude Code、Codex、OpenClaw等调用。其解决的是将既有数据源行为与格式封装给Agent使用的问题；没有证据说明这些协议研究由AI完成，因此为related-project、rea unknown。\n\n候选原帖补取返回Tweet not found，但封存全文和短链仍可读，链接展开确认仓库。补读2027年1月1日06:29:11北京时间提交4f55da14的README，该窗口后文档已是16层、106个端点、37个数据源，不以这些数字替换候选的历史口径。文档确认结构化Markdown内嵌Python的Skill、Agent兼容与格式封装，并记录复权、分红、解禁等数值修正及通达信部分行情命令失效，不能把有接口说明等同实时数据正确或长期可用。\n\n未执行Skill、安装库、登录数据源或获取行情；34／87／15和约12600星仅是候选推荐者当时的说法，不是本合集复测或当前仓库统计。不评估交易收益，也不把无需鉴权的宣传推广为所有数据源都无限制。",
+    "sources": [
+      {"label": "a-stock-data推荐与历史接口口径，2026-12-22封存候选", "url": "https://x.com/i/status/2135307607472742632"},
+      {"label": "窗口后补充：固定README与数据修正限制，2027-01-01北京时间", "url": "https://github.com/simonlin1212/a-stock-data/blob/4f55da14b845758471698f431ba1b194910308fa/README.md"}
+    ],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照：226赞、25438浏览、45转发、13回复；约12600星为原帖说法，非GitHub独立快照。"],
+    "en": {
+      "title": "a-stock-data: packaging Tongdaxin binary formats and other data-interface details as an agent skill",
+      "summary": "A candidate recommends a-stock-data for wrapping Tencent parameters, Tongdaxin end-of-day formats and Eastmoney headers for Claude/Codex and others. This does not establish AI-performed reversing or data correctness.",
+      "description": "The candidate posted at 17:33:00 Beijing time on December 22, 2026 recommends simonlin1212/a-stock-data against a background of fragmented Chinese A-share quotes, research and fund-flow interfaces. It describes a self-contained skill with 34 sources, 87 endpoints and 15 layers, handling segmented Tencent K-line parameters, Tongdaxin binary formats and Eastmoney Referer headers for Claude Code, Codex, OpenClaw and other agents. The concrete purpose is packaging existing source behavior and formats for agent use. There is no evidence AI performed the protocol research, so status is related project and REA attribution unknown.\n\nRetrieving the original post returned Tweet not found, but its sealed full text and short link remain available, and resolution confirmed the repository. Supplementary reading uses the README at commit 4f55da14, dated January 1, 2027 at 06:29:11 Beijing time. This post-window document has 16 layers, 106 endpoints and 37 sources; those figures do not replace the candidate's historical claims. It confirms a structured Markdown skill with embedded Python, agent compatibility and format wrappers, while documenting corrections to adjustment factors, dividends and restricted-share figures and failure of some Tongdaxin quote commands. An interface description proves neither live-data accuracy nor continued availability.\n\nNo skill was executed, library installed, source logged into or market data obtained. The 34/87/15 figures and approximately 12,600 stars are the recommender's contemporary claims, not independently measured or current repository statistics. Trading returns are not assessed, and authentication-free marketing is not generalized to unrestricted use of every source.",
+      "metadata": ["Candidate snapshot: 226 likes, 25,438 views, 45 reposts, 13 replies. Approximately 12,600 stars is the post's claim, not an independent GitHub snapshot."],
+      "source_labels": ["a-stock-data recommendation and historical interface claims, sealed December 22, 2026 candidate", "Post-window supplement: pinned README and data-correction caveats, January 1, 2027 Beijing time"]
+    }
+  },
+  {
+    "id": "jasonbotterill-gemini-ultra-gta6-mac-attempt",
+    "title": "让Gemini循环三周做GTA 6 Mac版：JasonBotterill的尝试自述",
+    "category": "games", "rea": "other-ai", "status": "in-progress",
+    "summary": "JasonBotterill称购买200美元Gemini Ultra并连续循环三周尝试GTA 6的Mac版本，没有公开可运行移植、源代码或兼容性测试。",
+    "description": "2026年12月22日18:08:53（北京时间），@JasonBotterill回复yacineMTB，称自己购买200美元Gemini Ultra方案，因为它不抱怨逆向工程，已经让它循环运行三周，目标是得到GTA 6的Mac版本。这是具名游戏、平台与模型方案的持续尝试，不是已经完成移植的发布。\n\n补取原帖确认账号，附链是配图。原帖没有交代目标版本、合法获得材料、逆向工具、具体已实现功能、成功构建、可运行程序或测试日志，也没有说明200美元对应订阅周期或三周的实际算力成本。三周是作者对运行经历的描述，不等于可审计工时或工程进度。本合集未取得游戏或运行任何目标代码；保留in-progress，不将它与其他GTA重建传闻合并。",
+    "sources": [{"label": "JasonBotterill的Gemini Ultra与GTA 6 Mac尝试，2026-12-22", "url": "https://x.com/i/status/2135316638434238714"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照：17赞、620浏览、0转发、2回复；200美元和三周均为作者自报，不是可运行成果证据。"],
+    "en": {
+      "title": "Three weeks of Gemini loops for GTA 6 on Mac: JasonBotterill's reported attempt",
+      "summary": "JasonBotterill reports buying a $200 Gemini Ultra plan and running loops for three weeks toward a Mac version of GTA 6, without public runnable-port, source-code or compatibility-test evidence.",
+      "description": "At 18:08:53 Beijing time on December 22, 2026, @JasonBotterill replies to yacineMTB, saying they bought a $200 Gemini Ultra plan because it does not complain about reverse engineering and have run it in a loop for three weeks to obtain a Mac version of GTA 6. This is an ongoing attempt with a named game, platform and model plan, not a completed port announcement.\n\nRetrieval confirmed the account and that the attached link is a photo. The post does not identify the target version, legally obtained material, reversing tools, implemented features, a successful build, runnable program or test logs. It does not specify the $200 subscription period or actual compute cost across the three weeks. Three weeks describes the author's experience, not auditable work hours or engineering progress. No game was obtained or target code run here; status remains in progress, separate from other GTA-reconstruction rumors.",
+      "metadata": ["Candidate snapshot: 17 likes, 620 views, 0 reposts, 2 replies. The $200 and three weeks are author claims, not evidence of a runnable result."],
+      "source_labels": ["JasonBotterill's Gemini Ultra and GTA 6 Mac attempt, December 22, 2026"]
+    }
+  },
+  {
+    "id": "miqdadgreeb-kindle4-claude-rea-revival",
+    "title": "Revive让Kindle 4续用：Claude写新桌面，REA研究遗失源码的旧程序",
+    "category": "hardware", "rea": "REA", "status": "in-progress",
+    "summary": "Almiqdad Yahya称用Claude与REA让停服Kindle 4续用；补充K4文档说明以Ghidra研究遗失源码的两个Revive旧程序，重写Rust桌面，真机仅一台、未独立复现。",
+    "description": "2026年12月22日18:48:21（北京时间），Almiqdad Yahya（@MiqdadGreeb）说自己的Kindle 4仍可工作，但Amazon年内结束支持，于是用Claude和REA研究、赋予新用途，并邀请使用和贡献。短链展开到miqdadgithub/K4，项目名为Revive。\n\n补读窗口后2026年12月23日04:01:38北京时间提交e4b6458c的README及reverse-engineering文档，具体逆向对象不是整个Amazon阅读服务：作者第一版Revive源码遗失，设备上只留下home与revive-session两个编译程序。项目记录以REA 7.0.0、Ghidra 12.2只读分析，查看字符串、交叉引用和伪代码，定位启动、返回原桌面、电源事件、设置和绘制等行为，以指导新版重写；Ghidra输出不是原始源码。\n\n文档将分工写为作者决定功能并测一台Kindle 4，Claude Code编写代码、测试、文档与图片，REA／Ghidra研究旧二进制。新版Rust桌面接KOReader阅读，另有日历和任务；只支持非触屏Kindle 4、4.1.x固件，须事先具备越狱、KUAL、MRInstaller和KOReader，本项目不提供越狱。它不是恢复Amazon购书或带复制保护内容阅读。\n\n项目称可返回原桌面，但开机按Back的恢复路径尚未真机测试。首页截图由程序用示例数据在电脑绘制，外框也是绘图，不当作独立设备照片。未取得旧二进制、构建项目、运行测试或操作Kindle；一台真机、功能与性能仍为项目报告。补充文档晚于窗口，不能反填为候选发布时已核实的全部功能，保持in-progress。",
+    "sources": [
+      {"label": "MiqdadGreeb的Kindle 4续用与Claude／REA自述，2026-12-22", "url": "https://x.com/i/status/2135326569195590109"},
+      {"label": "窗口后补充：Revive固定README、分工与一台真机边界，2026-12-23北京时间", "url": "https://github.com/miqdadgithub/K4/blob/e4b6458cb519ac8b060a14c0e6d6e3efd42641ff/README.md"},
+      {"label": "窗口后补充：遗失源码的两个旧程序与只读逆向记录，同一固定提交", "url": "https://github.com/miqdadgithub/K4/blob/e4b6458cb519ac8b060a14c0e6d6e3efd42641ff/docs/reverse-engineering.md"}
+    ],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照：0赞、44浏览、0转发、0回复；补充README的32毫秒首页与约3秒开书为项目自报，未测性能。"],
+    "en": {
+      "title": "Revive keeps Kindle 4 useful: Claude writes a desktop while REA studies old programs with lost source",
+      "summary": "Almiqdad Yahya credits Claude and REA for reviving a discontinued Kindle 4. K4 docs describe Ghidra analysis of two old Revive binaries with lost source and a Rust desktop rewrite, reported on one device and not reproduced here.",
+      "description": "At 18:48:21 Beijing time on December 22, 2026, Almiqdad Yahya (@MiqdadGreeb) says their Kindle 4 still works but Amazon ended support earlier in the year, so they used Claude and REA to understand it and give it a new life, inviting users and contributors. The short link resolves to miqdadgithub/K4, named Revive.\n\nSupplementary reading uses the README and reverse-engineering document pinned to commit e4b6458c, dated December 23, 2026 at 04:01:38 Beijing time, after the window. The precise reverse-engineering target is not Amazon's entire reading service: source for the author's first Revive version was lost, leaving two compiled programs, home and revive-session, on the device. The project records read-only analysis with REA 7.0.0 and Ghidra 12.2, using strings, cross-references and pseudocode to locate startup, return-to-stock, power-event, settings and drawing behavior to guide a rewrite. Ghidra output is not original source.\n\nThe documented division of work has the author choosing features and testing on one Kindle 4, Claude Code writing code, tests, documentation and pictures, and REA/Ghidra studying old binaries. The new Rust home screen uses KOReader for books and adds calendars and tasks. Only non-touch Kindle 4 devices with firmware 4.1.x are supported, already equipped with a jailbreak, KUAL, MRInstaller and KOReader; the project supplies no jailbreak. It does not restore Amazon book purchasing or reading of copy-protected content.\n\nThe project reports returning to the stock interface, but the hold-Back-at-boot recovery route is not device-tested. Homepage screenshots are computer-rendered with sample data and a drawn device surround, not independent hardware photographs. No old binaries were obtained, project built, tests run or Kindle operated here. The single-device result, features and performance remain project reports. Later docs are not backdated as all verified at candidate publication; status remains in progress.",
+      "metadata": ["Candidate snapshot: 0 likes, 44 views, 0 reposts, 0 replies. The supplementary README's 32 ms home screen and approximately 3-second book opening are project claims, not performance measured here."],
+      "source_labels": ["MiqdadGreeb's Kindle 4 revival and Claude/REA account, December 22, 2026", "Post-window supplement: pinned Revive README, attribution and single-device limit, December 23, 2026 Beijing time", "Post-window supplement: two old binaries with lost source and read-only reversing notes, same pinned commit"]
+    }
+  },
+  {
+    "id": "higgsfield-launch-video-agent-aesthetic-698-report",
+    "title": "6.98美元重做Higgsfield发布视频美学：Bisma AI的Agent流程转述",
+    "category": "apps", "rea": "other-ai", "status": "unverified",
+    "summary": "Bisma AI称有人以6.98美元反推Higgsfield发布视频美学，输入社媒链接与改动描述由Agent处理；原作者、账单、实现和相似度未取得。",
+    "description": "2026年12月22日18:54:25（北京时间），Bisma AI（@Bisma_hunn）转述有人把Higgsfield发布视频的整体美学反推重做，成本6.98美元，并宣传输入TikTok、Instagram或YouTube链接、描述想改什么后由Agent处理。这是具体参考视频与工作流的二手报告，不是Higgsfield软件本体逆向，也不认定为Bisma亲自完成。\n\n补取原帖确认账号，尝试展开try-it短链返回HTTP 403，未取得原作者、参考视频版本、输出对照、生成模型、工程代码和费用账单。6.98美元不升级为完整制作成本或经核实节省，所谓整体美学重建也不是客观相似度测量。封存互动只能说明传播快照，不能证明功能完成。\n\n本合集未访问受保护录音或重建发布视频，没有制作或嵌入任何音乐，也不推断Agent能处理所有链接。保留unverified，并与其他Higgsfield视频、产品重建项目分开。",
+    "sources": [{"label": "Bisma AI转述Higgsfield发布视频美学与6.98美元，2026-12-22", "url": "https://x.com/i/status/2135328098883445237"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["封存候选：166赞、39391浏览、8转发、8回复；补取计数不同，不混用为同一时刻热度。"],
+    "en": {
+      "title": "Rebuilding a Higgsfield launch video's aesthetic for $6.98: Bisma AI's agent-workflow retelling",
+      "summary": "Bisma AI says someone reverse-engineered a Higgsfield launch video's aesthetic for $6.98 using social links and change requests for an agent. The creator, bill, implementation and similarity evidence were not obtained.",
+      "description": "At 18:54:25 Beijing time on December 22, 2026, Bisma AI (@Bisma_hunn) retells a claim that someone reverse-engineered the aesthetic of a Higgsfield launch video for $6.98, advertising a workflow in which users supply a TikTok, Instagram or YouTube link and desired changes for an agent. This is a secondhand report with a concrete reference video and workflow, not reversing Higgsfield's software, and not attributed to Bisma as the maker.\n\nRetrieval confirmed the account. Resolving the try-it short link returned HTTP 403, leaving the original creator, reference-video version, output comparison, generation model, project code and bill unavailable. The $6.98 is neither verified total production cost nor demonstrated savings, and rebuilding an entire aesthetic is not an objective similarity measurement. Sealed engagement describes circulation, not completed functionality.\n\nNo protected recording was accessed or launch video rebuilt here; no music was made or embedded. Support for every link is not inferred. Retained as unverified, distinct from other Higgsfield videos and product-rebuilding projects.",
+      "metadata": ["Sealed candidate: 166 likes, 39,391 views, 8 reposts, 8 replies. Retrieval returned different counts, not combined as one engagement snapshot."],
+      "source_labels": ["Bisma AI retells the Higgsfield launch-video aesthetic and $6.98 claim, December 22, 2026"]
+    }
+  },
+  {
+    "id": "rafse7en-optical-flow-code-tracing-motion-rebuild",
+    "title": "从参考视频光流拟合方程：Rafael Salazar的code tracing动效重建",
+    "category": "algorithms", "rea": "other-ai", "status": "in-progress",
+    "summary": "Rafse7en称用参考视频光流路径拟合数学方程，人工调参后经code-graph Agent Skill渲染，获得可编辑的动效；未公开实现或误差测试。",
+    "description": "2026年12月22日19:14:30（北京时间），Rafael Salazar（@Rafse7en）描述一个code tracing工具：不去恢复他人的After Effects／Blender制作栈，而从参考视频取光流路径、直接拟合数学方程，保留轻量和可编辑的表示。他称手工调整参数后交给code-graph Agent Skill渲染，并询问是否发布Skill。帖子以素数在极坐标中呈现星系状图案作视觉背景，不是关于密码安全性或数论算法的研究。\n\n具体用途是从观测运动反推可编辑的动画表达；原帖没有给出参考视频、拟合方程、工具源码、光流算法、重建误差或性能指标，也没有说明AI参与光流与拟合，能确认的AI环节是作者所述Agent Skill渲染。不能把它写成自动恢复原AE／Blender工程、已公开可用Skill或准确重现任意视频。\n\n补取原帖确认账号；未下载视频、运行工具、拟合数学模型或生成带音乐的内容。保留in-progress和作者归因，发布与效果均未独立核验。",
+    "sources": [{"label": "Rafse7en的光流、方程与Agent渲染流程，2026-12-22", "url": "https://x.com/i/status/2135333151488766053"}],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照：0赞、88浏览、0转发、0回复；是否发布Skill仍是作者提问，未取得实现。"],
+    "en": {
+      "title": "Fitting equations to reference-video optical flow: Rafael Salazar's code-tracing animation rebuild",
+      "summary": "Rafse7en describes fitting mathematical equations to reference-video optical-flow paths, manually tuning parameters and rendering through a code-graph agent skill for editable animation. Implementation and error tests are not public here.",
+      "description": "At 19:14:30 Beijing time on December 22, 2026, Rafael Salazar (@Rafse7en) describes a code-tracing tool. Instead of recovering somebody's After Effects/Blender production stack, it extracts optical-flow paths from a reference video and fits mathematical equations directly for a lightweight, editable representation. The author reports hand-tuning parameters, rendering through a code-graph agent skill and asking whether to release the skill. Prime numbers appearing galaxy-like in polar coordinates provide visual context; this is not research into cryptographic security or number-theoretic algorithms.\n\nThe concrete use is inferring an editable animation representation from observed motion. No reference video, fitted equations, source, optical-flow algorithm, reconstruction error or performance figures are provided. AI involvement in optical flow or fitting is not specified; the supported AI role is the reported agent-skill rendering step. This is not automatic recovery of an original AE/Blender project, an already released skill or accurate reproduction of arbitrary videos.\n\nRetrieval confirmed the account. No video was downloaded, tool run, mathematical model fitted or music-bearing output generated here. Status remains in progress with author attribution; release and effectiveness are not independently verified.",
+      "metadata": ["Candidate snapshot: 0 likes, 88 views, 0 reposts, 0 replies. Skill release is still the author's question; implementation was not obtained."],
+      "source_labels": ["Rafse7en's optical-flow, equation and agent-rendering workflow, December 22, 2026"]
+    }
+  },
+  {
+    "id": "beanpod-feishu-recorder-local-ai-setup-research",
+    "title": "飞书录音豆不再续费？BeanPod本地同步与AI配置的调研，而非实测",
+    "category": "hardware", "rea": "unknown", "status": "related-project",
+    "summary": "KadenyiRuth调查BeanPod并建议用Codex等配置录音豆本地同步，但明确自己没实施；项目文档给出D3200互通、AI整理及固件04.92测试限制。",
+    "description": "2026年12月22日19:26:26（北京时间），@KadenyiRuth说自己899元买的飞书录音豆半年会员到期后需69元／月，于是调查开源替代方案，推荐andyhuo520/beanpod，建议让Codex等AI工具协助安装和配置，把自己的录音同步到Mac。作者明确最终没有折腾，而是打算卖掉设备改用Get录音卡；这不是候选作者已跑通BeanPod的报告。\n\n补读2026年11月17日20:47:29北京时间提交0e883bbe的固定README，早于窗口，仅作项目背景。豆仓是非官方macOS 26客户端，目标为Anker soundcore D3200录音豆，协议整理归功tacshi/Soundcore，提供本地下载、转写、整理与MCP／命令行Agent连接。文档只称测试过已在官方App开通且固件04.92的录音豆；从未开通设备的可用性未知，同一设备只能连接一个客户端，另一个GetSeed GSC10适配尚未真机测过。\n\n候选把2.5G称为安装包内存占用，项目文档则将约2.5GB列为本机整理模型大小，不能据此给出应用内存或包体测量。收费、月费和绕开官方App的说法是候选作者调研口径；不是绕过付费云端服务授权的实测，也不证明AI完成了原始协议逆向。未安装或执行目标代码、操作录音豆、取得私人录音或验证节省费用，保留related-project、rea unknown。",
+    "sources": [
+      {"label": "KadenyiRuth的BeanPod调研及自己未实施的说明，2026-12-22", "url": "https://x.com/i/status/2135336154467643733"},
+      {"label": "窗口前背景：固定BeanPod README、协议归属与固件测试限制，2026-11-17", "url": "https://github.com/andyhuo520/beanpod/blob/0e883bbe9daff0c1f13ea6ad4e3165ea2b2fc734/README.md"}
+    ],
+    "snapshot_date": "2026-12-22",
+    "metadata": ["候选快照：1赞、255浏览、0转发、1回复；899元、半年会员、69元／月是作者经历，不是统一售价或经验证省费。"],
+    "en": {
+      "title": "Avoid renewing a Feishu recorder subscription? Research into BeanPod local sync and AI setup, not a hands-on test",
+      "summary": "KadenyiRuth investigates BeanPod and suggests Codex-assisted local recorder setup, explicitly without trying it. Project docs describe D3200 interoperability and AI organization, limited to firmware 04.92 testing.",
+      "description": "At 19:26:26 Beijing time on December 22, 2026, @KadenyiRuth reports paying 899 yuan for a Feishu recording bean, then facing 69 yuan per month after six months of included membership. The author researches open-source alternatives, recommends andyhuo520/beanpod and suggests Codex or other AI tools assist installation and configuration to sync personal recordings to a Mac. They explicitly did not try it and instead plan to sell the device and switch to a Get recording card. This is not the candidate author's successful BeanPod test.\n\nSupplementary reading uses the README pinned to commit 0e883bbe, dated November 17, 2026 at 20:47:29 Beijing time, before the window and used only as project background. BeanPod is an unofficial macOS 26 client for the Anker soundcore D3200 recorder, crediting tacshi/Soundcore for protocol documentation and offering local downloads, transcription, organization and MCP/CLI agent integration. The docs report testing only firmware 04.92 devices already activated in the official app. Never-activated devices are untested, only one client may connect at a time, and the separate GetSeed GSC10 adapter has not been tested on hardware.\n\nThe candidate calls 2.5G installer memory usage; the docs identify approximately 2.5 GB as the local organization-model size. Neither is an application memory or package-size measurement here. Pricing, subscriptions and bypassing the official app are the candidate author's research account, not a demonstrated bypass of paid cloud-service authorization or evidence that AI originally reversed the protocol. No target code was installed or run, recorder operated, private recording obtained or savings verified. Status remains related project and REA attribution unknown.",
+      "metadata": ["Candidate snapshot: 1 like, 255 views, 0 reposts, 1 reply. The 899 yuan, six-month membership and 69 yuan/month describe the author's experience, not universal pricing or verified savings."],
+      "source_labels": ["KadenyiRuth's BeanPod research and explicit non-implementation, December 22, 2026", "Pre-window background: pinned BeanPod README, protocol attribution and firmware-test limits, November 17, 2026"]
+    }
+  },
+  {
     "id": "insignia-google-assistant-claude-firmware-dump-attempt",
     "title": "停产Insignia语音设备导固件：csmattd借Claude尝试却反复被拦",
     "category": "hardware", "rea": "other-ai", "status": "in-progress",
@@ -507,22 +656,26 @@
     "id": "scali-claude-pklite-disassembly-tooling-friction",
     "title": "Scali重启PKLITE文件逆向：Claude自写解包器，反汇编交接仍不顺",
     "category": "apps", "rea": "other-ai", "status": "in-progress",
-    "summary": "Scali让Claude反汇编PKLITE封装文件，报告缺工具时模型自写解包器、40分钟逼近额度；拟以纯文本反汇编交接，重启约三年前搁置的项目，未有完成结果。",
-    "description": "2026年12月22日05:55:59（北京时间），Scali（@Scalibq）说自己通常会用IDA，但多年使用的反汇编器与AI整合不顺，可能只好把反汇编保存成纯文本交给Claude，而不能在同一交互工具中导航和修改。其打算让Claude下次先取得PKLITE工具。PKLITE是旧可执行文件压缩工具，此处文件名和目标程序未公开。\n\n按需补读作者串，05:31:43原帖称Claude已运行40分钟并提示额度超过90%；05:40:21回复解释请求是反汇编一个PKLITE封装文件，Claude因没有工具而自写解包器，作者认为自己先解包可省很多时间，但不清楚之后为何仍耗时。05:48:07只说等能恢复会话后看结果。06:42:08本轮另一候选补充，该逆向项目约三年前以人工方式开始后搁置，现想比较AI多快能追回当年进度并最终完成。\n\n这些是作者对工具摩擦、额度和重启目标的自述，不代表解包器正确、反汇编已完成或三年前项目已复原；40分钟与90%也不是完整工程工时或token数量。本合集补读原串以识别作者和上下文，不把补充帖子列为新增候选，未下载PKLITE、目标文件或执行分析。REA未提及。",
+    "summary": "Scali重启PKLITE封装DOS程序研究，报告Claude已产出较可读代码，并要求适配128k机器；窗口后称已节省栈空间达到目标，但PCjr速度差异仍待处理，未独立验证。",
+    "description": "2026年12月22日05:55:59（北京时间），Scali（@Scalibq）说自己通常会用IDA，但多年使用的反汇编器与AI整合不顺，可能只好把反汇编保存成纯文本交给Claude，而不能在同一交互工具中导航和修改。其打算让Claude下次先取得PKLITE工具。PKLITE是旧可执行文件压缩工具，此处文件名和目标程序未公开。\n\n早前作者串中，05:31:43原帖称Claude已运行40分钟并提示额度超过90%；05:40:21回复解释请求是反汇编一个PKLITE封装文件，Claude因没有工具而自写解包器，作者认为自己先解包可省很多时间，但不清楚之后为何仍耗时。05:48:07只说等能恢复会话后看结果。06:42:08说明，该逆向项目约三年前以人工方式开始后搁置，现想比较AI多快能追回当年进度并最终完成。\n\n本窗口19:14:42的新候选给出更具体的下一步：让Claude把程序放进128k机器运行，作者说自己早前的人工研究已实现这一目标，知道哪里可省空间。补读19:07:31的父回复，作者称继续运行的Claude已产出代码，逻辑变量命名使它比另一输出更可读；这是作者观感，不是正确性指标。\n\n窗口后20:07:53的补充回复称Claude已达到目标，选择与作者近似的节省方案，并发现16k预留栈中几乎只用2k；作者人工研究当年未动栈，而在其他地方找到更多节省。20:39:58进一步明确目标机器为PCjr，指出Claude尚不知128k机器比扩展内存机器慢，计划再告知模型。后续自报不混入窗口候选，也不把省内存写成已解决硬件时序或性能。\n\n这些是作者的工具摩擦、代码产出与内存进展自述，没有取得可重建源码、目标文件、字节匹配、内存测量或真机日志；不证明解包器正确、原源码恢复或整个项目完成。40分钟与90%不是完整工程工时或token数量。本合集只读原串，未下载PKLITE、目标文件或执行分析，REA未提及，仍为in-progress。",
     "sources": [
       {"label": "Scali谈PKLITE与纯文本反汇编交接，2026-12-22 05:55:59北京时间", "url": "https://x.com/i/status/2135132196729970720"},
       {"label": "Scali说明约三年前项目的AI重启目标，2026-12-22 06:42:08北京时间", "url": "https://x.com/i/status/2135143810103492699"},
       {"label": "补充作者原串：40分钟与额度提示，2026-12-22 05:31:43北京时间", "url": "https://x.com/i/status/2135126091111207259"},
-      {"label": "补充作者解释PKLITE文件与Claude自写解包器，2026-12-22 05:40:21北京时间", "url": "https://x.com/i/status/2135128265010675731"}
+      {"label": "补充作者解释PKLITE文件与Claude自写解包器，2026-12-22 05:40:21北京时间", "url": "https://x.com/i/status/2135128265010675731"},
+      {"label": "本窗口候选：让Claude适配128k机器，2026-12-22 19:14:42北京时间", "url": "https://x.com/i/status/2135333202206019625"},
+      {"label": "补充父回复：Claude产出较可读代码，2026-12-22 19:07:31北京时间", "url": "https://x.com/i/status/2135331394222202933"},
+      {"label": "窗口后补充：作者称达到目标并节省栈空间，2026-12-22 20:07:53北京时间", "url": "https://x.com/i/status/2135346584237805915"},
+      {"label": "窗口后补充：PCjr内存与速度限制仍待告知模型，2026-12-22 20:39:58北京时间", "url": "https://x.com/i/status/2135354658956906553"}
     ],
     "snapshot_date": "2026-12-22",
-    "metadata": ["两条候选快照分别0赞／31浏览、1赞／37浏览；补充原串用于目标与作者归因，不增加候选数量。"],
+    "metadata": ["历史两条候选快照分别0赞／31浏览、1赞／37浏览；本窗口128k候选为1赞、57浏览、0转发、2回复。补充原串不增加候选数量，16k／2k栈数值仍为作者自报。"],
     "en": {
       "title": "Scali restarts PKLITE-file reversing: Claude writes an unpacker, but disassembly handoff remains awkward",
-      "summary": "Scali reports Claude writing an unpacker for a PKLITE-packed file and approaching a usage limit after forty minutes. Plain-text disassembly is a proposed handoff for a project shelved about three years earlier; completion is not reported.",
-      "description": "At 05:55:59 Beijing time on December 22, 2026, Scali (@Scalibq) says they would normally use IDA but find AI integration awkward in the disassembler they have used for years. They may have to save disassembly as plain text for Claude rather than navigate and edit it in the same interactive tool. They plan to tell Claude to obtain PKLITE tooling first next time. PKLITE compresses older executables; the file name and target program are not public here.\n\nSupplementary reading of the author's thread finds a 05:31:43 post reporting forty minutes of Claude work and a notice that usage exceeds 90%. A 05:40:21 reply explains the request was disassembling a PKLITE-packed file: lacking the tool, Claude wrote its own unpacker. Scali thinks unpacking manually first would have saved substantial effort but does not know why later work still took so long. A 05:48:07 reply merely plans to inspect results after resuming the session. Another supplied candidate, at 06:42:08, says this is a reversing project started manually about three years earlier and shelved, now restarted to see how quickly AI can regain the old progress and eventually finish it.\n\nThese are self-reports about tool friction, usage and restart goals, not evidence that the unpacker is correct, disassembly complete or the old project recovered. Forty minutes and 90% are not total engineering effort or a token count. The thread was read to establish attribution and context; supplementary posts are not new candidates. No PKLITE tool or target was downloaded and no analysis executed here. REA is unmentioned.",
-      "metadata": ["The two candidate snapshots show 0 likes/31 views and 1 like/37 views. Supplementary thread posts establish target and attribution, not additional candidates."],
-      "source_labels": ["Scali on PKLITE and plain-text disassembly handoff, December 22, 2026 at 05:55:59 Beijing time", "Scali's AI restart goal for a roughly three-year-old project, December 22, 2026 at 06:42:08 Beijing time", "Supplementary original thread: forty minutes and usage notice, December 22, 2026 at 05:31:43 Beijing time", "Supplementary author explanation of the PKLITE file and Claude-written unpacker, December 22, 2026 at 05:40:21 Beijing time"]
+      "summary": "Scali restarts investigation of a PKLITE-packed DOS program, reports more readable Claude output and requests a 128k-machine version. Post-window replies claim stack savings met the target, but PCjr speed differences remain to address; not independently verified.",
+      "description": "At 05:55:59 Beijing time on December 22, 2026, Scali (@Scalibq) says they would normally use IDA but find AI integration awkward in the disassembler they have used for years. They may have to save disassembly as plain text for Claude rather than navigate and edit it in the same interactive tool. They plan to tell Claude to obtain PKLITE tooling first next time. PKLITE compresses older executables; the file name and target program are not public here.\n\nIn the earlier author thread, a 05:31:43 post reports forty minutes of Claude work and a notice that usage exceeds 90%. A 05:40:21 reply explains the request was disassembling a PKLITE-packed file: lacking the tool, Claude wrote its own unpacker. Scali thinks unpacking manually first would have saved substantial effort but does not know why later work still took so long. A 05:48:07 reply merely plans to inspect results after resuming the session. At 06:42:08 the author explains that this reversing project began manually about three years earlier and was shelved, now restarted to compare how quickly AI can regain the old progress and eventually finish it.\n\nThis window's new candidate, at 19:14:42, specifies the next step: ask Claude to make the program run on a 128k machine. Scali says the earlier manual research already achieved that target and identified where space could be saved. A supplementary parent at 19:07:31 says the resumed Claude session produced code with more readable logical variable names than another output. This is the author's impression, not a correctness metric.\n\nA post-window supplement at 20:07:53 says Claude met the target, choosing savings similar to the author's and finding that barely 2k of a reserved 16k stack was used. Scali's earlier manual work left the stack alone and found more savings elsewhere. At 20:39:58, the author identifies the machine as a PCjr and says Claude has not realized a 128k machine is slower than one with expanded memory, which they plan to explain. These later reports are not in-window candidates, and memory savings do not establish solved hardware timing or performance.\n\nThese remain author reports of tool friction, code output and memory progress. Rebuildable source, target files, byte comparisons, memory measurements and hardware logs were not obtained; unpacker correctness, original-source recovery and project completion are not established. Forty minutes and 90% are not total engineering effort or a token count. Only the thread was read here; no PKLITE tool or target was downloaded or analysis executed. REA is unmentioned; status remains in progress.",
+      "metadata": ["The two historical candidate snapshots show 0 likes/31 views and 1 like/37 views. This window's 128k candidate has 1 like, 57 views, 0 reposts and 2 replies. Supplementary thread posts are not additional candidates; the 16k/2k stack figures remain author claims."],
+      "source_labels": ["Scali on PKLITE and plain-text disassembly handoff, December 22, 2026 at 05:55:59 Beijing time", "Scali's AI restart goal for a roughly three-year-old project, December 22, 2026 at 06:42:08 Beijing time", "Supplementary original thread: forty minutes and usage notice, December 22, 2026 at 05:31:43 Beijing time", "Supplementary author explanation of the PKLITE file and Claude-written unpacker, December 22, 2026 at 05:40:21 Beijing time", "In-window candidate: asking Claude for a 128k-machine version, December 22, 2026 at 19:14:42 Beijing time", "Supplementary parent: more readable Claude output, December 22, 2026 at 19:07:31 Beijing time", "Post-window supplement: reported success and stack savings, December 22, 2026 at 20:07:53 Beijing time", "Post-window supplement: PCjr memory/speed limitation still to explain to the model, December 22, 2026 at 20:39:58 Beijing time"]
     }
   },
   {

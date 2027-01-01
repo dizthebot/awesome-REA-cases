@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/algorithms.md)
 
+- [rea-audio：为Agent逐层分析本地音频的相关工具](../cases/rea-audio-local-song-layer-analysis-tool.md) — deepspacebug发布rea-audio，称在本机逐层测量歌曲供人或Agent理解；后续文档区分响度测量与节拍、调性等推断，本合集仅整理工具，不重建歌曲。 **[其他 AI 逆向 · 相关项目]**
+- [从参考视频光流拟合方程：Rafael Salazar的code tracing动效重建](../cases/rafse7en-optical-flow-code-tracing-motion-rebuild.md) — Rafse7en称用参考视频光流路径拟合数学方程，人工调参后经code-graph Agent Skill渲染，获得可编辑的动效；未公开实现或误差测试。 **[其他 AI 逆向 · 进行中]**
 - [先判断市场还有没有机会：Oliver以Gemini／Codex拆钱包成交逻辑](../cases/polymarket-wallet-radar-gemini-codex-trade-decomposition.md) — Oliver_Asyou称自录Polymarket原始成交建动态钱包雷达，Gemini重拉交易、Codex专用skill深拆感兴趣的钱包；目的是观察市场机会，不是已复制聪明钱收益。 **[其他 AI 逆向 · 待验证]**
 - [fuckAIGC研究知网检测行为：词语与跨段窗口校准的自测转述](../cases/fuckaigc-cnki-detector-word-window-calibration-report.md) — 候选转述fuckAIGC以逐词校准、跨段窗口与表格处理研究知网AIGC检测，并报告三份样本；未读仓库、原报告或跨版本对照，不把检测分数当作者身份或学术合规证明。 **[其他 AI 逆向 · 待验证]**
 - [两小时拆爆款内容：AyccAI称Muse整理六类30条钩子模板](../cases/muse-viral-content-thirty-hooks-six-categories-report.md) — AyccAI称花两小时让Muse研究爆款内容，得到六类30条带例子的钩子模板，供以后写帖；没有参考样本、模板正文或传播效果对照。 **[其他 AI 逆向 · 待验证]**

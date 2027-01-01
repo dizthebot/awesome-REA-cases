@@ -10,14 +10,14 @@
 
 [REA](https://github.com/morluto/rea)（Reverse Engineer Anything）通过 CLI / MCP，让编程 Agent 调用本地逆向分析工具。本集合不局限于 REA，也收录其他 AI 辅助逆向和为 AI 工具实现互通的项目。
 
-当前收录 **4289 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
+当前收录 **4297 个案例与项目**，按用途分类，不设 Top N 或热度门槛。
 
 ## 目录
 
-- [游戏与游戏保存](categories/games.md)（784）
-- [硬件与设备互通](categories/hardware.md)（1081）
-- [应用与客户端](categories/apps.md)（1693）
-- [算法与功能重建](categories/algorithms.md)（731）
+- [游戏与游戏保存](categories/games.md)（785）
+- [硬件与设备互通](categories/hardware.md)（1083）
+- [应用与客户端](categories/apps.md)（1696）
+- [算法与功能重建](categories/algorithms.md)（733）
 - [贡献案例](CONTRIBUTING.md) · [维护方法](MAINTENANCE.md)
 
 工具标注：`REA` / `其他 AI 逆向` / `未确认使用 REA`。阶段标注：`待验证` / `进行中` / `分析测试` / `相关项目`；有标注的也列在主目录，但不等同于已完成成果。
@@ -26,6 +26,7 @@
 
 ### 游戏与游戏保存
 
+- [让Gemini循环三周做GTA 6 Mac版：JasonBotterill的尝试自述](cases/jasonbotterill-gemini-ultra-gta6-mac-attempt.md) — JasonBotterill称购买200美元Gemini Ultra并连续循环三周尝试GTA 6的Mac版本，没有公开可运行移植、源代码或兼容性测试。 **[其他 AI 逆向 · 进行中]**
 - [ACNL旧3DS模组：rydoginator称60FPS与多人支持，AI只是辅助](cases/rydoginator-acnl-old3ds-multiplayer-ai-assisted-mod.md) — rydoginator在ACNL模组串中报告旧3DS稳定60FPS与双方均须安装的多人支持；新回复明确多年逆向经验、多数手写、AI代码经人工测试复核，仍称coming soon。 **[其他 AI 逆向 · 进行中]**
 - [整理翻译时AI主动分析游戏脚本：Yufan Sheng的线路梳理自述](cases/yufan-sheng-ai-game-script-translation-route-analysis.md) — Yufan Sheng称要求整理翻译和完善约束文件，AI却自行逆向游戏脚本并整理线路分支；未具名游戏、模型或验证路线覆盖。 **[其他 AI 逆向 · 待验证]**
 - [Sonic Unleashed Java版：NotAn127借Claude／ChatGPT重建Android与Windows移植](cases/sonic-unleashed-j2me-notan127-ai-android-port.md) — v0.2.5候选介绍Gameloft的J2ME索尼克重建，报告447/451方法匹配；后补固定文档已列Windows、编辑器和额外关卡，但匹配不覆盖移植改动，须自备JAR。 **[其他 AI 逆向 · 进行中]**
@@ -813,6 +814,8 @@
 
 ### 硬件与设备互通
 
+- [Revive让Kindle 4续用：Claude写新桌面，REA研究遗失源码的旧程序](cases/miqdadgreeb-kindle4-claude-rea-revival.md) — Almiqdad Yahya称用Claude与REA让停服Kindle 4续用；补充K4文档说明以Ghidra研究遗失源码的两个Revive旧程序，重写Rust桌面，真机仅一台、未独立复现。 **[REA · 进行中]**
+- [飞书录音豆不再续费？BeanPod本地同步与AI配置的调研，而非实测](cases/beanpod-feishu-recorder-local-ai-setup-research.md) — KadenyiRuth调查BeanPod并建议用Codex等配置录音豆本地同步，但明确自己没实施；项目文档给出D3200互通、AI整理及固件04.92测试限制。 **[未确认使用 REA · 相关项目]**
 - [停产Insignia语音设备导固件：csmattd借Claude尝试却反复被拦](cases/insignia-google-assistant-claude-firmware-dump-attempt.md) — csmattd称周末与Claude尝试导出停产Insignia Google Assistant设备固件，学到不少但反复被标记为hacking；没有报告导出成功或替代固件。 **[其他 AI 逆向 · 进行中]**
 - [让Claude边测固件边选探点：Seve的桌面飞针工作台构想](cases/seve-claude-desktop-flying-probe-firmware-scenario-idea.md) — Seve设想Claude同步测试固件／场景、选择板上探点和仿真时机；父串质疑单探针、人工接线与稳定时间，作者承认想要桌面版而非已建成机器。 **[其他 AI 逆向 · 待验证]**
 - [两台LG显示器不用抢遥控：KewkD报告239字节补丁与Agent控制](cases/lg-v311-monitor-ddc-239byte-patch-ai-control-report.md) — KewkD称研究LG v3.11固件，239字节补丁恢复DP／USB-C上的输入、PIP/PBP与电源控制，并提供CLI和SKILL.md；两台真机与恢复时间为作者自报，未读项目代码。 **[未确认使用 REA · 相关项目]**
@@ -1897,6 +1900,9 @@
 
 ### 应用与客户端
 
+- [450兹罗提的Sonos控制App：dfordesign想交给本地模型与REA研究](cases/sonos-controller-local-model-rea-450pln-idea.md) — dfordesign看到售价450兹罗提的Sonos音箱控制App，表示想把它交给本地模型与REA；只是具体研究构想，没有实施或替代客户端。 **[REA · 待验证]**
+- [a-stock-data：把通达信二进制格式等数据接口细节封进Agent Skill](cases/a-stock-data-binary-format-agent-skill-report.md) — 候选推荐a-stock-data，以Skill封装腾讯参数、通达信盘后格式和东财请求头供Claude／Codex等调用；不能据此归因AI完成逆向，也不验证行情正确。 **[未确认使用 REA · 相关项目]**
+- [6.98美元重做Higgsfield发布视频美学：Bisma AI的Agent流程转述](cases/higgsfield-launch-video-agent-aesthetic-698-report.md) — Bisma AI称有人以6.98美元反推Higgsfield发布视频美学，输入社媒链接与改动描述由Agent处理；原作者、账单、实现和相似度未取得。 **[其他 AI 逆向 · 待验证]**
 - [不只复制界面：idhamrsd提出用AI拆design.md来学设计](cases/ai-design-md-breakdown-learning-workflow-idea.md) — idhamrsd建议把AI逆向用于学习：拆解design.md，理解设计方法再用于自己的工作流；未给具体文档或已重建界面。 **[其他 AI 逆向 · 待验证]**
 - [接低价卡网上游前先用AI研究：了解原理的idea](cases/ai-low-price-card-platform-upstream-assessment-idea.md) — 回复者说遇到低价卡网会考虑用AI逆向其原理，再决定是否放心接上游；没有具名站点、实际分析或安全结论。 **[其他 AI 逆向 · 待验证]**
 - [汽水音乐后台控制碰壁：merrymoon拆解五种Windows AI CUA](cases/merrymoon-windows-cua-electron-background-analysis.md) — merrymoon为Windows汽水音乐后台控制研究五种CUA源码与二进制，报告UIA空树、虚拟触控与锁屏限制；是AI工具互通研究，未确认AI代做逆向。 **[未确认使用 REA · 分析测试]**
@@ -1904,7 +1910,7 @@
 - [Gather涨价后的内部替代：作者称借reverse engineer anything一天重建](cases/gather-rea-sage-teacher-internal-rebuild-report.md) — 作者回顾在Synthesis与sage_teacher使用Gather，称几个月前涨价后用reverse engineer anything一天做出更便宜的内部版本、目前运行良好；未提供功能清单、代码或成本。 **[REA · 待验证]**
 - [DeepSeek TP2自研Rust/CUDA引擎：用REA逆向负载测工具调用与稳定性](cases/deepseek-tp2-rust-cuda-rea-inference-workload-report.md) — 作者称以新的Rust/CUDA引擎运行DeepSeek TP2，让REA研究未具名软件，报告两台算力舱解码超75TPS；逆向结果仍待翌日观察，没有正确性或对照测试。 **[REA · 进行中]**
 - [InstantClone重建直播延迟工具：InstantDelay作者谈REA克隆与稳定性差别](cases/instantclone-rea-instantdelay-stream-delay-rebuild.md) — InstantDelay作者推荐别人使用REA重建的开源InstantClone，解释直播延迟防窥屏用途；原服务的2023年原型、数百小时压测与千余用户不属于克隆成果。 **[REA · 待验证]**
-- [Scali重启PKLITE文件逆向：Claude自写解包器，反汇编交接仍不顺](cases/scali-claude-pklite-disassembly-tooling-friction.md) — Scali让Claude反汇编PKLITE封装文件，报告缺工具时模型自写解包器、40分钟逼近额度；拟以纯文本反汇编交接，重启约三年前搁置的项目，未有完成结果。 **[其他 AI 逆向 · 进行中]**
+- [Scali重启PKLITE文件逆向：Claude自写解包器，反汇编交接仍不顺](cases/scali-claude-pklite-disassembly-tooling-friction.md) — Scali重启PKLITE封装DOS程序研究，报告Claude已产出较可读代码，并要求适配128k机器；窗口后称已节省栈空间达到目标，但PCjr速度差异仍待处理，未独立验证。 **[其他 AI 逆向 · 进行中]**
 - [Glyph v0.5.0：Ghidra接ML指纹与可选LLM的ELF分析工具介绍](cases/glyph050-elf-ghidra-ml-binary-analysis-project.md) — 西班牙语介绍称Glyph v0.5.0分析32／64位多架构ELF，组合Ghidra反编译、ML指纹、二进制相似度、图与可选LLM的CWE扫描；未给样本或验证数据。 **[其他 AI 逆向 · 相关项目]**
 - [AnyDive：转述shriyanshagniho用Claude一天重建Skydive](cases/anydive-claude-skydive-open-source-rebuild-report.md) — TestZeusAI相关引用帖称shriyanshagniho以Claude一天逆向OpenAI Skydive并做开源AnyDive，未给实现或行为对照。 **[其他 AI 逆向 · 待验证]**
 - [PortCode：本地模型研究原程序再移植Rust，演示是脚本回放而非模型能力证明](cases/portcode-local-llm-rust-reverse-engineering-agent.md) — LakoMoor的Agent提供证据账本、golden对照与构建门控；固定README承认脚本模型测试，尚未基准测试具体DeepSeek／Qwen版本。 **[其他 AI 逆向 · 相关项目]**
@@ -3593,6 +3599,8 @@
 
 ### 算法与功能重建
 
+- [rea-audio：为Agent逐层分析本地音频的相关工具](cases/rea-audio-local-song-layer-analysis-tool.md) — deepspacebug发布rea-audio，称在本机逐层测量歌曲供人或Agent理解；后续文档区分响度测量与节拍、调性等推断，本合集仅整理工具，不重建歌曲。 **[其他 AI 逆向 · 相关项目]**
+- [从参考视频光流拟合方程：Rafael Salazar的code tracing动效重建](cases/rafse7en-optical-flow-code-tracing-motion-rebuild.md) — Rafse7en称用参考视频光流路径拟合数学方程，人工调参后经code-graph Agent Skill渲染，获得可编辑的动效；未公开实现或误差测试。 **[其他 AI 逆向 · 进行中]**
 - [先判断市场还有没有机会：Oliver以Gemini／Codex拆钱包成交逻辑](cases/polymarket-wallet-radar-gemini-codex-trade-decomposition.md) — Oliver_Asyou称自录Polymarket原始成交建动态钱包雷达，Gemini重拉交易、Codex专用skill深拆感兴趣的钱包；目的是观察市场机会，不是已复制聪明钱收益。 **[其他 AI 逆向 · 待验证]**
 - [fuckAIGC研究知网检测行为：词语与跨段窗口校准的自测转述](cases/fuckaigc-cnki-detector-word-window-calibration-report.md) — 候选转述fuckAIGC以逐词校准、跨段窗口与表格处理研究知网AIGC检测，并报告三份样本；未读仓库、原报告或跨版本对照，不把检测分数当作者身份或学术合规证明。 **[其他 AI 逆向 · 待验证]**
 - [两小时拆爆款内容：AyccAI称Muse整理六类30条钩子模板](cases/muse-viral-content-thirty-hooks-six-categories-report.md) — AyccAI称花两小时让Muse研究爆款内容，得到六类30条带例子的钩子模板，供以后写帖；没有参考样本、模板正文或传播效果对照。 **[其他 AI 逆向 · 待验证]**

@@ -8,9 +8,9 @@
 
 A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperability, behavior-preserving app rebuilding and game preservation—including failed attempts and author corrections.
 
-# 4289 cases & projects
+# 4297 cases & projects
 
-**Latest dated case source update:** December 26, 2026, 18:42 (supplementary Supra documentation) · **Last maintained / counts as of:** December 27, 2026, 04:39 · Beijing time (UTC+8). Later project documentation does not advance the continuous evidence cutoff.
+**Latest dated case source update:** January 1, 2027, 06:29 (supplementary a-stock-data documentation) · **Last maintained / counts as of:** January 2, 2027, 00:01 · Beijing time (UTC+8). Later project documentation does not advance the continuous evidence cutoff.
 
 Updates **6× daily** · [Full index](INDEX.en.md) · [Browse categories](#browse-by-category)
 
@@ -33,7 +33,7 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 7. **[ZOTAC SPECTRA Link: sync GPU lighting on Linux](cases/en/zotac-spectra-link-gemini-antigravity-linux.md)** · `2026-12-22` author report; `2026-12-21` pinned README — **Gemini/Antigravity-assisted FireStorm research** replaces a Windows-only switch with a Linux ARGB client. Docs report one RTX 5090 SOLID OC setup; resume persistence is untested and the OpenRGB patch passed only a dry-run. Docs read, hardware not tested here. `In progress`
 8. **[Supra: rebuild Saturn racing, then change the clock deliberately](cases/en/supra-sega-touring-car-saturn-claude-native-port.md)** · `2026-12-22` v1.0.0 report; `2026-12-26` pinned README — danisandoval credits **Claude and Ghidra** for function-by-function C++ porting and project-reported **frame, memory and save comparisons**. Default 60 Hz changes the original 30 Hz logic; cross-rate replays drift and small CPU timing differences remain. Own USA disc required; docs read, not rebuilt here. `Analysis test`
 9. **[Batman & Robin: test each reconstruction layer](cases/en/batman-robin-crabsmack-claude-native-rebuild.md)** · `2026-12-22` v1.7.2 report; `2026-12-24` pinned README — crabsmack credits **Claude Code**, reporting **1,343 C functions and 12.7 million state sync points across 209 recordings**. Byte-matching disassembly and native behavior checks are distinct; default widescreen changes gameplay, while checks use 4:3. Own ROM required; docs read, not rebuilt here. `Analysis test`
-10. **[Nokia 6600: emulate the phone, not just its screen](cases/en/bookazoid-nokia6600-ai-arm-dsp-gsm-emulation.md)** · `2026-12-20` author report; `2026-09-13–14` supporting thread — bookazoid_ credits **five months of AI-assisted research** for ARM/Symbian, DSP and I/Q emulation, reporting **calls and incoming texts through a real GSM base station**. Models repeatedly got stuck; older C55/Sail notes still allow for missing instructions and untried CSD. Posts read, not run here. `In progress`
+10. **[Revive: keep a Kindle 4 useful after support ends](cases/en/miqdadgreeb-kindle4-claude-rea-revival.md)** · `2026-12-22` author report; `2026-12-23` pinned docs — **REA/Ghidra study two old Revive binaries with lost source; Claude Code writes a Rust replacement** with KOReader, calendars and tasks. Reported on one Kindle, not rebuilt here; already-jailbroken hardware required. Demo screens use sample data, and one recovery path is untested. `In progress`
 
 ## Classic cases
 
@@ -51,10 +51,10 @@ Covers [REA](https://github.com/morluto/rea) and other AI-assisted work. REA con
 
 | Category | Entries |
 | :--- | ---: |
-| [Games & preservation](categories/en/games.md) | **784** |
-| [Hardware & interoperability](categories/en/hardware.md) | **1081** |
-| [Applications & clients](categories/en/apps.md) | **1693** |
-| [Algorithms & feature recovery](categories/en/algorithms.md) | **731** |
+| [Games & preservation](categories/en/games.md) | **785** |
+| [Hardware & interoperability](categories/en/hardware.md) | **1083** |
+| [Applications & clients](categories/en/apps.md) | **1696** |
+| [Algorithms & feature recovery](categories/en/algorithms.md) | **733** |
 
 [**View all cases →**](INDEX.en.md) · [Contribute (中文)](CONTRIBUTING.md) · [Maintenance (中文)](MAINTENANCE.md)
 

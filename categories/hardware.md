@@ -2,6 +2,8 @@
 
 [返回主目录](../README.zh-CN.md) | [English](en/hardware.md)
 
+- [Revive让Kindle 4续用：Claude写新桌面，REA研究遗失源码的旧程序](../cases/miqdadgreeb-kindle4-claude-rea-revival.md) — Almiqdad Yahya称用Claude与REA让停服Kindle 4续用；补充K4文档说明以Ghidra研究遗失源码的两个Revive旧程序，重写Rust桌面，真机仅一台、未独立复现。 **[REA · 进行中]**
+- [飞书录音豆不再续费？BeanPod本地同步与AI配置的调研，而非实测](../cases/beanpod-feishu-recorder-local-ai-setup-research.md) — KadenyiRuth调查BeanPod并建议用Codex等配置录音豆本地同步，但明确自己没实施；项目文档给出D3200互通、AI整理及固件04.92测试限制。 **[未确认使用 REA · 相关项目]**
 - [停产Insignia语音设备导固件：csmattd借Claude尝试却反复被拦](../cases/insignia-google-assistant-claude-firmware-dump-attempt.md) — csmattd称周末与Claude尝试导出停产Insignia Google Assistant设备固件，学到不少但反复被标记为hacking；没有报告导出成功或替代固件。 **[其他 AI 逆向 · 进行中]**
 - [让Claude边测固件边选探点：Seve的桌面飞针工作台构想](../cases/seve-claude-desktop-flying-probe-firmware-scenario-idea.md) — Seve设想Claude同步测试固件／场景、选择板上探点和仿真时机；父串质疑单探针、人工接线与稳定时间，作者承认想要桌面版而非已建成机器。 **[其他 AI 逆向 · 待验证]**
 - [两台LG显示器不用抢遥控：KewkD报告239字节补丁与Agent控制](../cases/lg-v311-monitor-ddc-239byte-patch-ai-control-report.md) — KewkD称研究LG v3.11固件，239字节补丁恢复DP／USB-C上的输入、PIP/PBP与电源控制，并提供CLI和SKILL.md；两台真机与恢复时间为作者自报，未读项目代码。 **[未确认使用 REA · 相关项目]**
